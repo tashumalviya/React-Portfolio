@@ -111,21 +111,21 @@ export const EXPERIENCE_ITEMS = [
   },
   {
     side: "tl-left",
-    logo: "yhills",
-    date: "Oct 2024 - Nov 2024 • Virtual Internship",
-    title: "Java Programming Intern",
-    company: "YHills Edutech Pvt. Ltd.",
-    desc: "Developed 10+ Java programming solutions using Core Java, OOP concepts, and data structures. Completed 20+ coding assignments and debugging challenges, applying object-oriented principles to write clean, reusable, and maintainable code. Improved analytical thinking and problem-solving skills through practical coding exercises.",
-    skills: ["Core Java", "OOP", "Data Structures", "Problem Solving", "Debugging", "Code Optimization" ]
-  },
-  {
-    side: "tl-right",
     logo: "codesoft",
     date: "Nov 2024 - Dec 2024 • Virtual Internship",
     title: "C++ Programming Intern",
     company: "CodSoft",
     desc: "Completed a 4-week virtual internship focused on C++ programming. Worked on practical coding tasks and projects involving object-oriented programming, algorithms, and problem-solving. Strengthened programming fundamentals and gained hands-on experience in developing structured C++ solutions.",
     skills: [ "C++", "OOP", "Algorithms", "Problem Solving", "Programming Fundamentals", "Project Development"]
+  },
+  {
+    side: "tl-right",
+    logo: "yhills",
+    date: "Oct 2024 - Nov 2024 • Virtual Internship",
+    title: "Java Programming Intern",
+    company: "YHills Edutech Pvt. Ltd.",
+    desc: "Developed 10+ Java programming solutions using Core Java, OOP concepts, and data structures. Completed 20+ coding assignments and debugging challenges, applying object-oriented principles to write clean, reusable, and maintainable code. Improved analytical thinking and problem-solving skills through practical coding exercises.",
+    skills: ["Core Java", "OOP", "Data Structures", "Problem Solving", "Debugging", "Code Optimization" ]
   }
 ];
 

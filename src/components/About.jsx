@@ -35,14 +35,8 @@ export default function About() {
 
     const typed = new Typed(typedRef.current, {
       strings: [
-        "Full Stack Developer",
-        "UI-UX Designer",
-        "Coder",
-        "Web Developer",
-        "React Developer",
-        "Java Enthusiast",
         "Frontend Developer",
-        "Tech Enthusiast",
+        "React Developer",
       ],
       typeSpeed: 100,
       backSpeed: 80,

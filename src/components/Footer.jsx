@@ -51,7 +51,7 @@ export default function Footer() {
             <h4>Contact</h4>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <span>Bhopal, India</span>
-            <span>Open for Freelance</span>
+            <span>Open to Internships & Full-time Roles</span>
           </div>
         </div>
       </div>

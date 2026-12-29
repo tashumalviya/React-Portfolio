@@ -2,15 +2,15 @@
 
 # 🚀 React Portfolio
 
-A modern, responsive developer portfolio built with **React**, **Vite**, and **Tailwind CSS**. The portfolio features a macOS-inspired interface, smooth animations, interactive components, and a clean user experience to showcase projects, skills, and achievements.
+A modern, responsive developer portfolio built with **React**, **Vite**, and **CSS**. The portfolio features a custom animated interface, smooth animations, interactive components, and a clean user experience to showcase projects, skills, and achievements.
 
 ## 🌐 Live Demo
 
-**Live Website:** * https://react-portfolio-pi-murex-85.vercel.app/ *
+**Live Website:** https://react-portfolio-pi-murex-85.vercel.app/
 
 ## ✨ Features
 
-* 💻 Modern macOS-inspired UI
+* 💻 Modern animated UI with 3D hero
 * ⚡ Built with React + Vite
 * 🎨 Responsive design for all devices
 * 🌙 Clean and elegant dark theme
@@ -27,14 +27,16 @@ A modern, responsive developer portfolio built with **React**, **Vite**, and **T
 
 * React.js
 * Vite
-* Tailwind CSS
+* CSS3
 * JavaScript (ES6+)
 
 **Libraries**
 
 * GSAP
 * Framer Motion
-* Lucide React
+* Three.js (React Three Fiber)
+* Lenis, Typed.js
+* EmailJS
 * React Icons
 
 ## 🚀 Getting Started

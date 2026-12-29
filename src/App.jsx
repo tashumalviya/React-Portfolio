@@ -16,8 +16,8 @@ export default function App() {
   const [revealed, setRevealed] = useState(false);
 
   useEffect(() => {
-    const t1 = setTimeout(() => setLoaded(true), 2200);
-    const t2 = setTimeout(() => setRevealed(true), 2350);
+    const t1 = setTimeout(() => setLoaded(true), 900);
+    const t2 = setTimeout(() => setRevealed(true), 1050);
     return () => { clearTimeout(t1); clearTimeout(t2); };
   }, []);
 

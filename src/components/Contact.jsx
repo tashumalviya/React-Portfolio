@@ -13,13 +13,20 @@ export default function Contact() {
       await emailjs.send(
         "service_yrfa9i8",
         "template_3j0c296",
-        { name: data.get("name"), email: data.get("email"), message: data.get("message") },
-        "-R4HBIrq12BwzD5F9"
+        {
+          name: data.get("name"),
+          email: data.get("email"),
+          subject: data.get("subject"),
+          title: data.get("subject"),
+          message: data.get("message"),
+        },
+        "-R4HBlrq12BwzD5F9"
       );
       alert("Message Sent Successfully!");
       form.reset();
     } catch (error) {
-      alert("Error: " + JSON.stringify(error));
+      console.error("EmailJS error:", error);
+      alert("Sorry, your message could not be sent. Please email me at malviyatashu@gmail.com");
     } finally {
       setSending(false);
     }
@@ -40,8 +47,8 @@ export default function Contact() {
           <div className="contact-content animate-left">
             <div className="contact-info">
               <a href="mailto:malviyatashu@gmail.com" className="contact-link"><span className="c-icon">✉</span>malviyatashu@gmail.com</a>
-              <a href="#" className="contact-link"><span className="c-icon">📍</span>Bhopal, India</a>
-              <a href="#" className="contact-link"><span className="c-icon">💼</span>Open for Freelance</a>
+              <span className="contact-link"><span className="c-icon">📍</span>Bhopal, India</span>
+              <span className="contact-link"><span className="c-icon">💼</span>Open to Internships & Full-time Roles</span>
             </div>
             <div className="social-links">
               <a href="https://github.com/tashumalviya" target="_blank" rel="noreferrer" className="social-btn" data-magnetic style={{ fontSize: 25 }}><i className="ri-github-fill"></i></a>
