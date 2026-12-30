@@ -1,4 +1,4 @@
-# Tashu Malviya — Portfolio (React + Vite JSX)
+# Tashu Malviya — Portfolio 
 
 # 🚀 React Portfolio
 
